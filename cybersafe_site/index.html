@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CyberSafe — интерактивный учебный проект о цифровой безопасности.">
+  <title>CyberSafe — твоя безопасность в интернете</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> Цифровая грамотность начинается с простых привычек</div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="CyberSafe — на главную">
+      <span class="brand-mark">C</span><span>Cyber<span>Safe</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#threats">Угрозы</a><a href="#protect">Защита</a><a href="#practice">Практика</a><a href="#quiz">Тест</a>
+    </nav>
+    <a class="header-cta" href="#quiz">Проверить знания <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> ТВОЯ ЦИФРОВАЯ БЕЗОПАСНОСТЬ</div>
+        <h1>Будь умнее<br>киберугроз<span>.</span></h1>
+        <p class="hero-text">Узнай, как защитить личные данные, распознавать мошенничество и чувствовать себя увереннее в интернете.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#threats">Изучить основы <span>→</span></a>
+          <a class="btn btn-secondary" href="#quiz">Пройти тест</a>
+        </div>
+        <div class="hero-note"><span class="shield-mini">✓</span> Практические советы без сложных терминов</div>
+      </div>
+      <div class="hero-visual" aria-label="Иллюстрация цифровой защиты">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="visual-card card-top"><span class="tiny-icon">✦</span><div><b>Защита активна</b><small>Твои данные важны</small></div><span class="status-dot"></span></div>
+        <div class="shield-graphic"><div class="shield-inner">✓</div></div>
+        <div class="visual-card card-bottom"><span class="lock-icon">⌑</span><div><b>Безопасность</b><small>Начинается с тебя</small></div></div>
+        <div class="floating-chip chip-left">2FA <span>включена</span></div>
+        <div class="floating-chip chip-right">🔒 <span>Данные под защитой</span></div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap" aria-label="О сайте">
+      <div><strong>06</strong><span>тем для изучения</span></div><div><strong>05</strong><span>практических ситуаций</span></div><div><strong>08</strong><span>вопросов в тесте</span></div><div><strong>100%</strong><span>обучение в браузере</span></div>
+    </section>
+
+    <section class="section section-wrap" id="threats">
+      <div class="section-heading">
+        <div><div class="eyebrow">ЗНАЙ СВОЕГО ПРОТИВНИКА</div><h2>Какие угрозы бывают<br>в интернете?</h2></div>
+        <p>Понимание распространённых угроз — первый шаг к тому, чтобы не стать их жертвой.</p>
+      </div>
+      <div class="threat-grid">
+        <article class="threat-card"><div class="card-icon icon-blue">✉</div><div class="card-kicker">01 / ОБМАН</div><h3>Фишинг</h3><p>Поддельные письма и сайты, которые пытаются выманить пароли, данные карты или коды подтверждения.</p><a href="#practice">Как распознать <span>↗</span></a></article>
+        <article class="threat-card"><div class="card-icon icon-purple">⌘</div><div class="card-kicker">02 / ВРЕДОНОСНОЕ ПО</div><h3>Вирусы и трояны</h3><p>Программы, которые могут повредить файлы, следить за действиями или открыть злоумышленнику доступ к устройству.</p><a href="#protect">Как защититься <span>↗</span></a></article>
+        <article class="threat-card"><div class="card-icon icon-orange">♙</div><div class="card-kicker">03 / МАНИПУЛЯЦИЯ</div><h3>Социальная инженерия</h3><p>Попытка заставить человека самому раскрыть секретные сведения под давлением, страхом или обещанием выгоды.</p><a href="#practice">Разобрать пример <span>↗</span></a></article>
+        <article class="threat-card"><div class="card-icon icon-green">▣</div><div class="card-kicker">04 / УЧЁТНЫЕ ЗАПИСИ</div><h3>Взлом аккаунта</h3><p>Получение доступа к профилю через слабый пароль, утечку данных или повторное использование паролей.</p><a href="#protect">Усилить защиту <span>↗</span></a></article>
+        <article class="threat-card"><div class="card-icon icon-pink">◉</div><div class="card-kicker">05 / ПРИВАТНОСТЬ</div><h3>Утечка данных</h3><p>Распространение личной информации без согласия: адресов, телефонов, фотографий и переписок.</p><a href="#protect">Сохранить приватность <span>↗</span></a></article>
+        <article class="threat-card threat-highlight"><div class="highlight-symbol">!</div><div class="card-kicker">ГЛАВНОЕ ПРАВИЛО</div><h3>Остановись и проверь</h3><p>Если сообщение торопит, пугает или обещает невероятную выгоду — не переходи по ссылке сразу.</p><a href="#practice">Потренироваться <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="protection-section" id="protect">
+      <div class="section-wrap protection-layout">
+        <div class="protection-copy"><div class="eyebrow light-eyebrow">ПРОСТЫЕ ПРИВЫЧКИ — СИЛЬНАЯ ЗАЩИТА</div><h2>Сделай безопасность<br>своей привычкой.</h2><p>Не нужно быть специалистом, чтобы заметно снизить риски. Начни с этих действий.</p>
+          <div class="check-list">
+            <div><span>✓</span><p><b>Используй уникальные пароли</b><small>Не повторяй один пароль на разных сайтах.</small></p></div>
+            <div><span>✓</span><p><b>Включи двухфакторную защиту</b><small>Дополнительное подтверждение усложняет взлом.</small></p></div>
+            <div><span>✓</span><p><b>Обновляй устройства и приложения</b><small>Обновления закрывают известные уязвимости.</small></p></div>
+            <div><span>✓</span><p><b>Проверяй ссылки и отправителей</b><small>Смотри на адрес сайта и не открывай сомнительные вложения.</small></p></div>
+          </div>
+        </div>
+        <div class="password-panel">
+          <div class="panel-top"><span class="panel-label">ИНСТРУМЕНТ</span><span class="panel-live"><i></i> Работает локально</span></div>
+          <h3>Проверь надёжность пароля</h3>
+          <p class="panel-description">Введи <b>пример пароля</b> — проверка выполняется прямо в браузере. Не используй настоящий пароль.</p>
+          <label class="input-label" for="passwordInput">Тестовый пароль</label>
+          <div class="password-input-wrap"><input id="passwordInput" type="password" placeholder="Например, Sun!River_2026" autocomplete="off"><button id="togglePassword" type="button" aria-label="Показать пароль">◉</button></div>
+          <div class="strength-row"><span>Надёжность</span><b id="strengthText">Пока не проверен</b></div>
+          <div class="strength-track"><div id="strengthBar"></div></div>
+          <ul class="criteria">
+            <li id="lengthRule">Не менее 12 символов</li><li id="caseRule">Заглавные и строчные буквы</li><li id="numberRule">Есть цифры</li><li id="symbolRule">Есть специальные символы</li>
+          </ul>
+          <div class="privacy-note">🔐 Пароль не отправляется на сервер и не сохраняется. Всё работает на твоём устройстве.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="practice">
+      <div class="section-heading">
+        <div><div class="eyebrow">ПРОВЕРЬ СВОЮ БДИТЕЛЬНОСТЬ</div><h2>Похоже на правду?<br>Решать тебе.</h2></div>
+        <p>Прочитай ситуацию и выбери безопасное действие. После ответа появится объяснение.</p>
+      </div>
+      <div class="scenario-shell">
+        <div class="scenario-progress"><span id="scenarioCounter">СИТУАЦИЯ 01 / 05</span><div class="scenario-dots" id="scenarioDots"></div></div>
+        <div class="scenario-content"><div class="scenario-tag" id="scenarioTag">ПОДОЗРИТЕЛЬНОЕ СООБЩЕНИЕ</div><h3 id="scenarioTitle">«Ваш аккаунт будет заблокирован!»</h3><p id="scenarioText">Тебе приходит сообщение якобы от службы поддержки: «Мы заметили подозрительную активность. Срочно перейдите по ссылке и подтвердите пароль, иначе аккаунт будет удалён через 10 минут».</p><div class="scenario-options" id="scenarioOptions"></div><div class="feedback" id="scenarioFeedback" aria-live="polite" hidden></div><div class="scenario-footer"><span id="scenarioScore">Верных ответов: 0</span><button class="btn btn-primary" id="nextScenario" disabled>Следующая ситуация <span>→</span></button></div></div>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="section-wrap quiz-layout">
+        <div><div class="eyebrow light-eyebrow">МИНИ-ТЕСТ CYBERSAFE</div><h2>Насколько ты<br>защищён?</h2><p>Ответь на 8 вопросов и узнай, насколько хорошо ты разбираешься в цифровой безопасности.</p><div class="quiz-facts"><span>◷ Около 3 минут</span><span>✦ 8 вопросов</span><span>✓ Результат сразу</span></div></div>
+        <div class="quiz-card" id="quizCard">
+          <div class="quiz-card-top"><span id="quizStep">ВОПРОС 1 ИЗ 8</span><span id="quizPercent">12%</span></div><div class="quiz-progress"><div id="quizProgressBar"></div></div>
+          <div id="quizQuestionArea"><h3 id="quizQuestion">Какой пароль безопаснее?</h3><div class="quiz-answers" id="quizAnswers"></div><button class="btn btn-primary quiz-next" id="quizNext" disabled>Ответить <span>→</span></button></div>
+          <div id="quizResult" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section-wrap">
+      <div class="final-icon">✦</div><div><div class="eyebrow">ТВОЙ СЛЕДУЮЩИЙ ШАГ</div><h2>Безопасный интернет<br>начинается с тебя.</h2><p>Поделись знаниями с друзьями и помоги сделать интернет безопаснее.</p></div><a class="btn btn-primary" href="#home">Вернуться наверх ↑</a>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">C</span><span>Cyber<span>Safe</span></span></a><p>Учебный проект по теме кибербезопасности.</p><span>© <span id="year"></span> CyberSafe</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
